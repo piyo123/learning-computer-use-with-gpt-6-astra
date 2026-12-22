@@ -45,14 +45,14 @@ GPT-5.6 Sol に言わせれば、`人間のマウスとキーボードを AI に
 
 ### PyAutoGUI 編
 
-  - 01-view-generated-playwright-code.py
-    Playwright が出力する `コード` を観察するのみのプログラムです。
+  - 01-view-generated-pyautogui-code.py
+    PyAutoGUI が出力する `コード` を観察するのみのプログラムです。
 
-  - 02-execute-playwright-wikipedia.py  
+  - 02-execute-pyautogui-wikipedia.py  
     Web ブラウザーを開いて Wikipedia を開き、織田信長の没年を取得します。  
     結果の標準出力は [こちら](pyautogui/02-output.txt) から、動画は [こちら][pyautogui_oda] からご確認いただけます。
 
-  - 03-execute-playwright-custom-page.py  
+  - 03-execute-pyautogui-custom-page.py  
 
     - 1: 簡単な自前の[ページ](https://piyo123.github.io/learning-computer-use-with-gpt-6-astra/otogi_list.html)におとぎ話のあらすじが書かれたページへのリンクがいくつかあります。この中から指示に基づき かぐや姫 が何から生まれたかを回答します。  
     結果の標準出力は [こちら](pyautogui/03-output-1.txt) から、動画は [こちら][pyautogui_otogi] からご確認いただけます。

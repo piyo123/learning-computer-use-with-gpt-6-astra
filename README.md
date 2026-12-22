@@ -33,15 +33,15 @@ GPT-5.6 Sol に言わせれば、`人間のマウスとキーボードを AI に
 
 - 02-execute-playwright-wikipedia.py  
   Web ブラウザーを開いて Wikipedia を開き、織田信長の没年を取得します。  
-  結果の標準出力は [こちら](playwright/02-output.txt) から、動画は [こちら][playwright_oda] からご確認いただけます。
+  結果の標準出力は [こちら](playwright/output-files/02-output.txt) から、動画は [こちら][playwright_oda] からご確認いただけます。
 
 - 03-execute-playwright-custom-page.py  
 
     - 1: 簡単な自前の[ページ](https://piyo123.github.io/learning-computer-use-with-gpt-6-astra/otogi_list.html)におとぎ話のあらすじが書かれたページへのリンクがいくつかあります。この中から指示に基づき かぐや姫 が何から生まれたかを回答します。  
-    結果の標準出力は [こちら](playwright/03-output-1.txt) から、動画は [こちら][playwright_otogi] からご確認いただけます。
+    結果の標準出力は [こちら](playwright/output-files/03-output-1.txt) から、動画は [こちら][playwright_otogi] からご確認いただけます。
 
     - 2: 同じく簡単なテキストボックスとボタンが配置されたページを開き、5つ縦に並んだテキストボックスの真ん中に現在時刻を入力、青と赤のボタンの内、青のボタンをクリックします。  
-    結果の標準出力は [こちら](playwright/03-output-2.txt) から、動画は [こちら][playwright_input1] からご確認いただけます。
+    結果の標準出力は [こちら](playwright/output-files/03-output-2.txt) から、動画は [こちら][playwright_input1] からご確認いただけます。
 
 ### PyAutoGUI 編
 
@@ -50,18 +50,18 @@ GPT-5.6 Sol に言わせれば、`人間のマウスとキーボードを AI に
 
   - 02-execute-pyautogui-wikipedia.py  
     Web ブラウザーを開いて Wikipedia を開き、織田信長の没年を取得します。  
-    結果の標準出力は [こちら](pyautogui/02-output.txt) から、動画は [こちら][pyautogui_oda] からご確認いただけます。
+    結果の標準出力は [こちら](pyautogui/output-files/02-output.txt) から、動画は [こちら][pyautogui_oda] からご確認いただけます。
 
   - 03-execute-pyautogui-custom-page.py  
 
     - 1: 簡単な自前の[ページ](https://piyo123.github.io/learning-computer-use-with-gpt-6-astra/otogi_list.html)におとぎ話のあらすじが書かれたページへのリンクがいくつかあります。この中から指示に基づき かぐや姫 が何から生まれたかを回答します。  
-    結果の標準出力は [こちら](pyautogui/03-output-1.txt) から、動画は [こちら][pyautogui_otogi] からご確認いただけます。
+    結果の標準出力は [こちら](pyautogui/output-files/03-output-1.txt) から、動画は [こちら][pyautogui_otogi] からご確認いただけます。
 
     - 2: 同じく簡単なテキストボックスとボタンが配置されたページを開き、5つ縦に並んだテキストボックスの真ん中に現在時刻を入力、青と赤のボタンの内、青のボタンをクリックします。  
-    結果の標準出力は [こちら](pyautogui/03-output-2.txt) から、動画は [こちら][pyautogui_input1] からご確認いただけます。
+    結果の標準出力は [こちら](pyautogui/output-files/03-output-2.txt) から、動画は [こちら][pyautogui_input1] からご確認いただけます。
 
     - 3: PowerShell で描画する簡易な Windows Form アプリケーションを操作します。テキストボックスに「Hello World!」と入力し、ボタンをクリックすると入力した値がポップアップ表示されます。  
-    結果の標準出力は [こちら](pyautogui/03-output-3-winform.txt) から、動画は [こちら][pyautogui_winform] からご確認いただけます。
+    結果の標準出力は [こちら](pyautogui/output-files/03-output-3-winform.txt) から、動画は [こちら][pyautogui_winform] からご確認いただけます。
 
 
 
